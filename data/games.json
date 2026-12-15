@@ -18,5 +18,10 @@
 		"Name": "Клинки во тьме",
 		"Stem": "rus-blades-in-the-dark",
 		"Language": "Русский"
+	},
+	{
+		"Name": "Last Christmas",
+		"Stem": "last-christmas",
+		"Language": "English"
 	}
 ]
