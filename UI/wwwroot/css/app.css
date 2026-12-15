@@ -216,3 +216,117 @@ fluent-select {
 	margin: 5px 10px !important;
 	justify-content: space-between;
 }
+
+
+
+/* ===== Last Christmas theme ===== */
+
+/* Page */
+html, body {
+	background: #1B4D2E !important;
+}
+fluent-design-system-provider,
+fluent-layout,
+fluent-body-content,
+main {
+	--fill-color: #1B4D2E !important;
+	background-color: #1B4D2E !important;
+}
+fluent-nav-menu {
+	background-color: #153D24 !important;
+}
+
+/* Header banner */
+header.header,
+.header-gutters,
+fluent-header {
+	background: #700B12 !important;
+	background-color: #700B12 !important;
+	color: #ffffff !important;
+}
+header.header h1,
+.header-gutters h1,
+fluent-header h1 {
+	color: #ffffff !important;
+}
+
+/* Gold accent buttons (not the red warning buttons) */
+fluent-button[appearance="accent"]:not([style*="scare-color"]) {
+	--accent-fill-rest: #E8B923 !important;
+	--accent-fill-hover: #F5CB4A !important;
+	--accent-fill-active: #C99A12 !important;
+	--foreground-on-accent-rest: #2B1A00 !important;
+	--foreground-on-accent-hover: #2B1A00 !important;
+	--foreground-on-accent-active: #2B1A00 !important;
+}
+fluent-button[appearance="accent"]:not([style*="scare-color"])::part(control) {
+	background: #E8B923 !important;
+	color: #2B1A00 !important;
+}
+fluent-button[appearance="accent"]:not([style*="scare-color"])::part(control):hover {
+	background: #F5CB4A !important;
+}
+
+/* Cards */
+fluent-card {
+	--fill-color: #2E7D4F !important;
+	--neutral-stroke-layer-rest: #E8B923 !important;
+}
+
+/* Text inputs */
+fluent-text-field,
+fluent-text-area,
+fluent-number-field {
+	--neutral-fill-input-rest: #700B12 !important;
+	--neutral-fill-input-hover: #8A1019 !important;
+	--neutral-fill-input-active: #5A090F !important;
+	--neutral-fill-input-focus: #700B12 !important;
+	--neutral-foreground-rest: #ffffff !important;
+}
+
+/* Dropdowns */
+fluent-select::part(control) {
+	background: #700B12 !important;
+	color: #ffffff !important;
+}
+fluent-select::part(selected-value),
+fluent-select::part(indicator) {
+	color: #ffffff !important;
+}
+fluent-select::part(listbox) {
+	background: #4A080D !important;
+	border-color: #E8B923 !important;
+}
+fluent-select fluent-option {
+	color: #ffffff !important;
+}
+
+/* Accordions */
+fluent-accordion-item {
+	background: #5F0D13 !important;
+	color: #ffffff !important;
+	border: none !important;
+	--neutral-foreground-rest: #ffffff !important;
+	--neutral-fill-stealth-rest: #5F0D13 !important;
+	--neutral-fill-stealth-hover: #700B12 !important;
+	--neutral-stroke-divider-rest: transparent !important;
+}
+fluent-accordion-item::part(heading),
+fluent-accordion-item::part(button),
+fluent-accordion-item::part(heading-content) {
+	background: #5F0D13 !important;
+	color: #ffffff !important;
+	border: none !important;
+}
+fluent-accordion-item::part(icon) {
+	color: #ffffff !important;
+}
+fluent-accordion-item::part(region) {
+	background: #3E080D !important;
+	color: #ffffff !important;
+	border: none !important;
+}
+fluent-accordion-item .vertical-stack {
+	background: transparent !important;
+	color: #ffffff !important;
+}
