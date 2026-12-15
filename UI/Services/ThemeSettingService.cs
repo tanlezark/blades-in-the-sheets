@@ -47,10 +47,10 @@ public class ThemeSettingService(NeutralBaseColor neutralBaseColor, AccentBaseCo
 
 	private static ThemeSetting Default => new()
 	{
-		AccentBaseColor = "#0078d4",
-		NeutralBaseColor = "#808080",
+		AccentBaseColor = "#B3202A",
+		NeutralBaseColor = "#5F7F6A",
 		BaseLayerLuminence = 0.15f,
-		ScareColor = "#E9835E"
+		ScareColor = "#FF6B5E"
 	};
 
 	public ThemeSetting DefaultTheme => Default;
