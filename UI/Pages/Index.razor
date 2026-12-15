@@ -63,8 +63,7 @@
 			</div>
 			<div class="vertical-stack card-body">
 				<p>@error.UserMessage</p>
-				<p>Please click the button below to copy the error details, then email me at <a href="mailto:arazni+blades@proton.me?subject=Blades in the Sheets Error&body=Copy the error details here">arazni+blades@proton.me</a>.</p>
-				<p>After emailing me the copied details, feel free to enable Download Mode and download the corrupted character file for your own purposes, then enable Delete Mode and delete this corrupted character.</p>
+				<p>Please click the button below to copy the error details</p>
 				<p>If you've previously exported this character, you can try importing the character's file again. Changes made between now and when the file was made will be lost, but it's something.</p>
 				<FluentButton Appearance="Appearance.Accent" OnClick="async _ => await CopyError(error)">Copy Error</FluentButton>
 			</div>
