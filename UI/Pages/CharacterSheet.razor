@@ -10,6 +10,7 @@
 @inject ILoader Loader
 @inject IToastService Toaster
 @inject HotKeys Hotkeys
+@inject IJSRuntime JS
 @implements IAsyncDisposable
 
 <FluentGrid Justify="JustifyContent.Center" Style="padding-bottom: 40px;">
@@ -29,5 +30,6 @@
 			<SheetNotebookCard GameSetting="GameSetting" Character="Character" />
 		</div>
 	</FluentGridItem>
+	<FluentButton IconStart="new Icons.Filled.Size20.ArrowDownload()" Appearance="Appearance.Accent" OnClick="Download" Style="position: fixed; right: 76px; bottom: 20px;" Title="Download Character" />
 	<FluentButton IconStart="@SaveIcon" Appearance="Appearance.Accent" OnClick="Save" Style="position: fixed; right: 20px; bottom: 20px;" Title="Save Character" />
 </FluentGrid>
