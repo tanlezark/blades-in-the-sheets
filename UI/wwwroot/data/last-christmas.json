@@ -685,43 +685,43 @@
 	"Heritages": [
 		{
 			"Name": "Surviving Elf",
-			"BlurbFlavor": "an actual elf",
+			"BlurbFlavor": "who survived the destruction of the North Pole",
 			"Description": "The Christmas Village is gone and your people with it, or near enough. You were away, you escaped early, or you belong to one of the Australian tribes that sent its best north and never got them back.",
     		"SuggestedActions": "Tinker or Prowl"
 		},
 		{
 			"Name": "New Yorker",
-			"BlurbFlavor": "from New York",
+			"BlurbFlavor": "who emerged from the New York turf wars",
 			"Description": "You lived through the Santa turf wars, you know that peace between Santas lasts about six months.",
     		"SuggestedActions": "Skirmish or Command"
 		},
 		{
 			"Name": "Australian",
-			"BlurbFlavor": "a survivor of Australia",
+			"BlurbFlavor": "who lived the Australian Christmas",
 			"Description": "You spent 2 years trapped in an eternal Christmas. Always Christmas, Never Winter. Then suddenly you were free.. but the scars remain.",
     		"SuggestedActions": "Attune or Consort"
 		},
 		{
 			"Name": "German",
-			"BlurbFlavor": "from Germany",
+			"BlurbFlavor": "who escaped the Wild Hunt",
 			"Description": "You come from the old country of the solstice, where the mist fell and the wild hunt prowls.",
     		"SuggestedActions": "Survey or Hunt"
 		},
 		{
 			"Name": "Cricketer",
-			"BlurbFlavor": "a former ashes cricketer",
+			"BlurbFlavor": "who was made and unmade at the MCG",
 			"Description": "You are a member of the Australian cricket team. At the MCG the lightning unmade you, then put you back together as a full Santa Candidate. You remember every day of the loop that came before.",
     		"SuggestedActions": "Finesse or Consort"
 		},
 		{
 			"Name": "The Unaffected",
-			"BlurbFlavor": "untouched by Christmas energy",
+			"BlurbFlavor": "who has an uncanny resistance to Christmas Energy",
 			"Description": "Christmas Energy slides off you. You were recruited to walk into places where everyone else loses themselves, and you resist the call of Christmas.",
     		"SuggestedActions": "Study or Survey"
 		},
 		{
 			"Name": "Unknown Candidate",
-			"BlurbFlavor": "from somewhere we haven't seen",
+			"BlurbFlavor": "whose story is new and unknown.",
 			"Description": "All around the world Santa Candidates were formed, even places our games haven't gone.",
     		"SuggestedActions": "Sway or Prowl"
 		}
@@ -791,19 +791,19 @@
 		{
 			"Name": "Military",
 			"Example": "Soldier, mercenary, elite elf operative, etc. You were trained to follow orders into bad places.",
-			"BlurbFlavor": "an enlisted",
+			"BlurbFlavor": "a soldier",
   		    "SuggestedActions": "Skirmish or Survey"
 		},
 		{
 			"Name": "Spotlight",
 			"Example": "Streamer, carol singer, failed actor, etc. People watched you, and you knew how to keep them watching.",
-			"BlurbFlavor": "a noble",
+			"BlurbFlavor": "a performer",
     		"SuggestedActions": "Sway or Finesse"
 		},
 		{
 			"Name": "Underworld",
 			"Example": "Street urchin, gang member, young thug, etc. You were already on the Naughty list and earned your place there.",
-			"BlurbFlavor": "a \"law-abiding citizen\"",
+			"BlurbFlavor": "A naughty lister",
     		"SuggestedActions": "Prowl or Skirmish"
 		}
 	],
