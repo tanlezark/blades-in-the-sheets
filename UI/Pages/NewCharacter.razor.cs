@@ -14,7 +14,11 @@ public partial class NewCharacter
 
 	protected override async Task OnParametersSetAsync()
 	{
-		GameFileStem ??= Models.Settings.Constants.Games.BladesInTheDarkStem;
+				if (GameFileStem is null)
+				{
+					var gameFiles = await Loader.LoadGameFiles();
+					GameFileStem = gameFiles.First().Stem;
+				}
 
 		GameSetting = await Loader.LoadSetting(GameFileStem);
 
