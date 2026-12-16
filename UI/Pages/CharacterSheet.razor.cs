@@ -53,7 +53,7 @@ public partial class CharacterSheet
 		}
 		catch (Exception ex)
 		{
-			Toaster.ShowError($"Failed to save, contact arazni on github and let her know: {ex}");
+			Toaster.ShowError($"Failed to save");
 			Console.Write(ex);
 			isSaving = false;
 			return;
