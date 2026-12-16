@@ -4,6 +4,8 @@ using Models.Characters;
 using Models.Settings;
 using Toolbelt.Blazor.HotKeys2;
 using Icons = Microsoft.FluentUI.AspNetCore.Components.Icons;
+using Microsoft.JSInterop;
+using System.Text;
 
 namespace UI.Pages;
 public partial class CharacterSheet
@@ -59,6 +61,24 @@ public partial class CharacterSheet
 
 		Toaster.ShowSuccess("Saved!");
 		isSaving = false;
+	}
+
+	async Task Download()
+	{
+		try
+		{
+			await Storage.Save(Character);
+			var json = await Storage.GetFile(Character.Id);
+			var bytes = Encoding.Unicode.GetBytes(json);
+			using var memory = new MemoryStream(bytes);
+			using var streamRef = new DotNetStreamReference(memory);
+			await using var module = await JS.InvokeAsync<IJSObjectReference>("import", "./Pages/Index.razor.js");
+			await module.InvokeVoidAsync("downloadFileFromStream", $"{Character.Dossier.Name} BitS.json", streamRef);
+		}
+		catch (Exception ex)
+		{
+			Toaster.ShowError($"Failed to download: {ex.Message}");
+		}
 	}
 
 	public async ValueTask DisposeAsync()
