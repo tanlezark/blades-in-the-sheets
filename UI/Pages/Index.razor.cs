@@ -24,8 +24,8 @@ public partial class Index
 
 	string[] AvailableLanguages { get; set; } = [];
 
-	GameFile SelectedGameFile { get; set; } = new(Games.BladesInTheDark, Games.BladesInTheDarkStem, Languages.English);
-
+	GameFile SelectedGameFile { get; set; } = new("Last Christmas", "last-christmas", Languages.English);
+	
 	string SelectedLanguage { get; set; } = Languages.English;
 
 	GameSetting[] GameSettings { get; set; } = [];
