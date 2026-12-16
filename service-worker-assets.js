@@ -257,16 +257,16 @@
       "url": "_framework\/Microsoft.JSInterop.WebAssembly.nsfh695mwg.wasm.br"
     },
     {
-      "hash": "sha256-q4wiiW88ihYcgcHuxB+8pZYiaykARL8em1zbS5GBhQs=",
-      "url": "_framework\/Models.iuy2meh7bo.wasm.br"
+      "hash": "sha256-XbJwlVUJ7TJLcKIdl67OIDk1RAMLh5OJmTVKzjUl3Yc=",
+      "url": "_framework\/Models.hsx2laq7av.wasm.br"
     },
     {
       "hash": "sha256-SBeeX5T0AxA7cyZN7bop2W4h0Qi0ZMr7u2SUFFnrqrs=",
       "url": "_framework\/Newtonsoft.Json.7nwps67rq0.wasm.br"
     },
     {
-      "hash": "sha256-EW5s4djlxddgX8S5bPYxssL4xf1tqkulHnQtVzXNEAw=",
-      "url": "_framework\/Persistence.yyemw8bssl.wasm.br"
+      "hash": "sha256-AtDuADYum\/fdCLk\/oFen2i3G4cvpUzgfhWxtlRHtst0=",
+      "url": "_framework\/Persistence.d4gt4lew8w.wasm.br"
     },
     {
       "hash": "sha256-UbUEVxNOC2ECn0kg4SfuBOTxz+wOkTrD\/6sYtayKEXk=",
@@ -453,20 +453,20 @@
       "url": "_framework\/Toolbelt.Blazor.HotKeys2.3w3z7lupmr.wasm.br"
     },
     {
-      "hash": "sha256-1YfsryD0ZL1NoScFmYpYCLub0gTqCo3i5JAGvTcOlrY=",
-      "url": "_framework\/UI.5a9nfh5nbs.wasm.br"
+      "hash": "sha256-MSV3g8IulLzelJo\/WzZzfobVEcaxHGutoXeVI1JGP\/c=",
+      "url": "_framework\/UI.wt2ex2ckgi.wasm.br"
     },
     {
       "hash": "sha256-3lCWrko3zwspV40aQhs2S\/IMkRSarnHRKIdkHhuXIBA=",
       "url": "_framework\/blazor.webassembly.js"
     },
     {
-      "hash": "sha256-JARVeZmI31boPmVa3A\/+2fFfj93aGpe5MZg6haRFQbU=",
+      "hash": "sha256-yXzjcXmvXPnfizwemWhAVfyj0Y\/akpCNwSYt5bCZKys=",
       "url": "_framework\/dotnet.js"
     },
     {
-      "hash": "sha256-XAcTuOY5AJ1UUDZyXpo+Gt0\/FdCB7O6S4pTx51yFknw=",
-      "url": "_framework\/dotnet.native.vmdt6h4yhb.wasm.br"
+      "hash": "sha256-EXsnR5cS6WqhkUc9tsHT\/VqNnne61mbq+WR5zKKchtQ=",
+      "url": "_framework\/dotnet.native.tio5ihiwn2.wasm.br"
     },
     {
       "hash": "sha256-BMhlc7TK\/3CxNS0TTKYNnQ28ZbeBwkMr7cJaRZfoag4=",
@@ -537,7 +537,7 @@
       "url": "data\/games.json"
     },
     {
-      "hash": "sha256-hsFy4+gprHw8eypU3+lj7eTK6aqsP4p2FI4wplVNiIM=",
+      "hash": "sha256-0m62s9tcgDyTVfCxku3k5OMaHRmKsX6DrbF7fwmUprM=",
       "url": "data\/last-christmas.json"
     },
     {
@@ -577,5 +577,5 @@
       "url": "brotliloader.min.js"
     }
   ],
-  "version": "cpemqCUl"
+  "version": "z4jxxTBd"
 };
