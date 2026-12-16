@@ -14,6 +14,12 @@ public partial class NewCharacterActionDotsCard
 
 	private V4ActionDots ViewModel { get; set; } = V4ActionDots.Empty();
 
+	string HeritageSuggestion => GameSetting.Heritages
+		.FirstOrDefault(h => h.Name == Character.Dossier.Heritage.Name)?.SuggestedActions ?? string.Empty;
+	
+	string BackgroundSuggestion => GameSetting.Backgrounds
+		.FirstOrDefault(b => b.Name == Character.Dossier.Background.Name)?.SuggestedActions ?? string.Empty;
+	
 	protected override void OnParametersSet()
 	{
 		ViewModel = new(Character, GameSetting, Character.Playbook.Name);
