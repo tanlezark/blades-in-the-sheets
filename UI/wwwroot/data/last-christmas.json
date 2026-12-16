@@ -643,7 +643,7 @@
 	"Heritages": [
 		{
 			"Name": "Surviving Elf",
-			"BlurbFlavor": "Elf who survived the destruction of the North Pole",
+			"BlurbFlavor": "elf who survived the destruction of the North Pole",
 			"Description": "The Christmas Village is gone and your people with it, or near enough. You were away, you escaped early, or you belong to one of the Australian tribes that sent its best north and never got them back.",
     		"SuggestedActions": "Tinker or Prowl"
 		},
@@ -761,7 +761,7 @@
 		{
 			"Name": "Underworld",
 			"Example": "Street urchin, gang member, young thug, etc. You were already on the Naughty list and earned your place there.",
-			"BlurbFlavor": "A naughty lister",
+			"BlurbFlavor": "a naughty lister",
     		"SuggestedActions": "Prowl or Skirmish"
 		}
 	],
