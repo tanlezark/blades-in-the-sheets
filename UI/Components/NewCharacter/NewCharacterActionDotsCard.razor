@@ -11,9 +11,17 @@
 		<FluentAccordion>
 			<FluentAccordionItem Heading="Put one dot in any action that you feel reflects your character's heritage." HeadingLevel="6">
 				<p>@ViewModel.Heritage: @ViewModel.HeritageDescription</p>
+				@if (!string.IsNullOrWhiteSpace(HeritageSuggestion))
+				{
+					<p>Suggested actions: @HeritageSuggestion</p>
+				}
 			</FluentAccordionItem>
 			<FluentAccordionItem Heading="Put one dot in any action that you feel reflects your character's background." HeadingLevel="6">
 				<p>@ViewModel.Background: @ViewModel.BackgroundDescription</p>
+				@if (!string.IsNullOrWhiteSpace(BackgroundSuggestion))
+				{
+					<p>Suggested actions: @BackgroundSuggestion</p>
+				}
 			</FluentAccordionItem>
 			<FluentAccordionItem Heading="Assign two more dots as you please. Some are already assigned according to your playbook." HeadingLevel="6">
 				<p>Each action dot represents your skill in that action. Mechanically, this translates to one die to roll per action dot when using that action.</p>
