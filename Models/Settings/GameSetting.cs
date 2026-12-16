@@ -66,7 +66,8 @@ public record HeritageSetting
 (
 	string Name,
 	string Description,
-	string BlurbFlavor
+	string BlurbFlavor,
+	string SuggestedActions = ""
 );
 
 public record ViceSetting
@@ -80,7 +81,8 @@ public record BackgroundSetting
 (
 	string Name,
 	string Example,
-	string BlurbFlavor
+	string BlurbFlavor,
+	string SuggestedActions = ""
 );
 
 public record AttributeSetting
