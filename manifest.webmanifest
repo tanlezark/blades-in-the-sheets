@@ -1,10 +1,10 @@
 {
-	"name": "Blades in the Sheets",
-	"short_name": "BitD Sheets",
+	"name": "Last Christmas Character Creator",
+	"short_name": "Last Christmas",
 	"version": "21",
 	"start_url": "./",
 	"display": "standalone",
-	"theme_color": "#776be7ff",
+	"theme_color": "#700B12",
 	"prefer_related_applications": false,
 	"icons": [
 		{
