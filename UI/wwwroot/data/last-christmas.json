@@ -54,13 +54,7 @@
 			],
 			"Rolodex": {
 				"Name": "Dangerous Friends",
-				"Friends": [
-					"Marlane, a pugilist",
-					"Chael, a vicious thug",
-					"Mercy, a cold killer",
-					"Grace, an extortionist",
-					"Sawtooth, a physicker"
-				]
+				"Friends": []
 			},
 			"Items": [
 				{
@@ -123,7 +117,7 @@
 				{
 					"TimesTakeable": 1,
 					"Name": "Survivor",
-					"Description": "From hard won experience or occult ritual, you are immune to the poisonous miasma of the deathlands and are able to subsist on the strange flora and fauna there. You get +1 stress box."
+					"Description": "From hard won experience or occult ritual, you are immune to the freezing cold of the north pole and are able to subsist on the strange flora and fauna there. You get +1 stress box."
 				},
 				{
 					"TimesTakeable": 1,
@@ -143,13 +137,7 @@
 			],
 			"Rolodex": {
 				"Name": "Deadly Friends",
-				"Friends": [
-					"Steiner, an assassin",
-					"Celene, a sentinel",
-					"Melvir, a physicker",
-					"Veleris, a spy",
-					"Casta, a bounty hunter"
-				]
+				"Friends": []
 			},
 			"Items": [
 				{
@@ -237,13 +225,7 @@
 			],
 			"Rolodex": {
 				"Name": "Clever Friends",
-				"Friends": [
-					"Stazia, an apothecary",
-					"Veldren, a psychonaut",
-					"Eckerd, a corpse thief",
-					"Jul, a blood dealer",
-					"Malista, a priestess"
-				]
+				"Friends": []
 			},
 			"Items": [
 				{
@@ -343,13 +325,7 @@
 			],
 			"Rolodex": {
 				"Name": "Shady Friends",
-				"Friends": [
-					"Telda, a beggar",
-					"Darmot, a bluecoat",
-					"Frake, a locksmith",
-					"Roslyn Kellis, a noble",
-					"Petra, a city clerk"
-				]
+				"Friends": []
 			},
 			"Items": [
 				{
@@ -437,13 +413,7 @@
 			],
 			"Rolodex": {
 				"Name": "Sly Friends",
-				"Friends": [
-					"Bryl, a drug dealer",
-					"Bazso Baz, a gang leader",
-					"Klyra, a tavern owner",
-					"Nyryx, a prostitute",
-					"Harker, a jail-bird"
-				]
+				"Friends": []
 			},
 			"Items": [
 				{
@@ -531,13 +501,7 @@
 			],
 			"Rolodex": {
 				"Name": "Shrewd Friends",
-				"Friends": [
-					"Salia, an information broker",
-					"Augus, a master architect",
-					"Jennah, a servant",
-					"Riven, a chemist",
-					"Jeren, a bluecoat archivist"
-				]
+				"Friends": []
 			},
 			"Items": [
 				{
@@ -625,13 +589,7 @@
 			],
 			"Rolodex": {
 				"Name": "Strange Friends",
-				"Friends": [
-					"Nyryx, a possessor ghost",
-					"Scurlock, a vampire",
-					"Setarra, a demon",
-					"Quellyn, a witch",
-					"Flint, a spirit trafficker"
-				]
+				"Friends": []
 			},
 			"Items": [
 				{
