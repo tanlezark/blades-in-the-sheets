@@ -378,7 +378,7 @@
 				{
 					"TimesTakeable": 1,
 					"Name": "Christmas Voice",
-					"Description": "You know the secret method to interact with a christmas spirit as if it was a normal human, regardless of how wild or feral it appears. You gain potency when communicating with the supernatural."
+					"Description": "You know the secret method to interact with a Christmas spirit as if it was a normal human, regardless of how wild or feral it appears. You gain potency when communicating with the supernatural."
 				},
 				{
 					"TimesTakeable": 1,
@@ -544,7 +544,7 @@
 				{
 					"TimesTakeable": 1,
 					"Name": "Compel",
-					"Description": "You can Attune to the ambient Christmas Energy to force a nearby christmas spirit to appear and obey a command you give it. You are not supernaturally terrified by a spirit you summon or compel (though your allies may be)."
+					"Description": "You can Attune to the ambient Christmas Energy to force a nearby Christmas spirit to appear and obey a command you give it. You are not supernaturally terrified by a spirit you summon or compel (though your allies may be)."
 				},
 				{
 					"TimesTakeable": 1,
@@ -822,7 +822,7 @@
 				{
 					"Name": "Attune",
 					"ShortDescription": "When you Attune, you open your mind to arcane power.",
-					"LongDescription": "You might communicate with a christmas spirit. You could try to perceive beyond sight in order to better understand your situation (but Surveying might be better)."
+					"LongDescription": "You might communicate with a Christmas spirit. You could try to perceive beyond sight in order to better understand your situation (but Surveying might be better)."
 				},
 				{
 					"Name": "Command",
