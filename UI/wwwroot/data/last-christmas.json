@@ -686,170 +686,125 @@
 		{
 			"Name": "Surviving Elf",
 			"BlurbFlavor": "an actual elf",
-			"Description": "The Christmas Village is gone and your people with it, or near enough. You were away, you escaped early, or you belong to one of the Australian tribes that sent its best north and never got them back."
+			"Description": "The Christmas Village is gone and your people with it, or near enough. You were away, you escaped early, or you belong to one of the Australian tribes that sent its best north and never got them back.",
+    		"SuggestedActions": "Tinker or Prowl"
 		},
 		{
 			"Name": "New Yorker",
 			"BlurbFlavor": "from New York",
-			"Description": "You lived through the Santa turf wars, you know that peace between Santas lasts about six months."
+			"Description": "You lived through the Santa turf wars, you know that peace between Santas lasts about six months.",
+    		"SuggestedActions": "Skirmish or Command"
 		},
 		{
 			"Name": "Australian",
 			"BlurbFlavor": "a survivor of Australia",
-			"Description": "You spent 2 years trapped in an eternal Christmas. Always Christmas, Never Winter. Then suddenly you were free.. but the scars remain."
+			"Description": "You spent 2 years trapped in an eternal Christmas. Always Christmas, Never Winter. Then suddenly you were free.. but the scars remain.",
+    		"SuggestedActions": "Attune or Consort"
 		},
 		{
 			"Name": "German",
 			"BlurbFlavor": "from Germany",
-			"Description": "You come from the old country of the solstice, where the mist fell and the wild hunt prowls."
+			"Description": "You come from the old country of the solstice, where the mist fell and the wild hunt prowls.",
+    		"SuggestedActions": "Survey or Hunt"
 		},
 		{
 			"Name": "Cricketer",
 			"BlurbFlavor": "a former ashes cricketer",
-			"Description": "You are a member of the Australian cricket team. At the MCG the lightning unmade you, then put you back together as a full Santa Candidate. You remember every day of the loop that came before."
+			"Description": "You are a member of the Australian cricket team. At the MCG the lightning unmade you, then put you back together as a full Santa Candidate. You remember every day of the loop that came before.",
+    		"SuggestedActions": "Finesse or Consort"
 		},
 		{
 			"Name": "The Unaffected",
 			"BlurbFlavor": "untouched by Christmas energy",
-			"Description": "Christmas Energy slides off you. You were recruited to walk into places where everyone else loses themselves, and you resist the call of Christmas."
+			"Description": "Christmas Energy slides off you. You were recruited to walk into places where everyone else loses themselves, and you resist the call of Christmas.",
+    		"SuggestedActions": "Study or Survey"
 		},
 		{
 			"Name": "Unknown Candidate",
 			"BlurbFlavor": "from somewhere we haven't seen",
-			"Description": "All around the world Santa Candidates were formed, even places our games haven't gone."
+			"Description": "All around the world Santa Candidates were formed, even places our games haven't gone.",
+    		"SuggestedActions": "Sway or Prowl"
 		}
 	],
 	"Vices": [
 		{
 			"Name": "Faith",
 			"Description": "You’re dedicated to an unseen power, forgotten god, ancestor, etc.",
-			"Sources": [
-				"Mother Narya, House of the Weeping Lady, Six Towers.",
-				"Ilacille, the ruins of the Temple to forgotten gods, Coalridge.",
-				"Nelisanne, The Church of the Ecstasy of the Flesh, Brightstone.",
-				"Lord Penderyn, the Archive of Echoes, Charterhall."
-			]
+			"Sources": []
 		},
 		{
 			"Name": "Gambling",
 			"Description": "You crave games of chance, betting on sporting events, etc.",
-			"Sources": [
-				"Spogg’s dice game, Crow’s Foot.",
-				"Grist, boxing, the Docks.",
-				"Helene, Silver Stag casino, Silkshore.",
-				"Master Vreen, hound racing, Nightmarket.",
-				"Lady Dusk, the Dusk Manor Club, Whitecrown.",
-				"Sergeant Velk, the fighting pits, Dunslough."
-			]
+			"Sources": []
 		},
 		{
 			"Name": "Luxury",
 			"Description": "Expensive or ostentatious displays of opulence.",
-			"Sources": [
-				"Singer, bath house, Crow’s Foot.",
-				"Harvale Brogan, the Centuralia Club, Brightstone.",
-				"Traven’s smoke shop, Coalridge.",
-				"Dunridge & Sons fine fabrics and tailoring, Nightmarket.",
-				"Chef Roselle, the Golden Plum restaurant, Six Towers.",
-				"Maestro Helleren, Spiregarden theater, Whitecrown."
-			]
+			"Sources": []
 		},
 		{
 			"Name": "Pleasure",
 			"Description": "Gratification from lovers, food, drink, drugs, art, theater, etc.",
-			"Sources": [
-				"Singer, bath house, Crow’s Foot.",
-				"Harvale Brogan, the Centuralia Club, Brightstone.",
-				"Traven’s smoke shop, Coalridge.",
-				"Dunridge & Sons fine fabrics and tailoring, Nightmarket.",
-				"Chef Roselle, the Golden Plum restaurant, Six Towers.",
-				"Maestro Helleren, Spiregarden theater, Whitecrown.",
-				"Mardin Gull, the Leaky Bucket, tavern, Crow’s Foot.",
-				"Pux Bolin, the Harping Monkey, tavern, Nightmarket.",
-				"Helene, Silver Stag casino, Silkshore.",
-				"Lady Freyla, the Emperor’s Cask, bar, Whitecrown.",
-				"Avrick, powder dealer, Barrowcleft.",
-				"Rolan Volaris, the Veil, social club, Nightmarket.",
-				"Madame Tesslyn, the Red Lamp, brothel, Silkshore.",
-				"Traven’s smoke shop, Coalridge.",
-				"Eldrin Prichard, the Silver Swan pleasure barge, Brightstone canals.",
-				"Jewel, Bird, and Shine, Catcrawl Alley, the Docks."
-			]
+			"Sources": []
 		},
 		{
 			"Name": "Obligation",
 			"Description": "You're devoted to a family, a cause, an organization, a charity, etc.",
-			"Sources": [
-				"Family members (heritage).",
-				"Former co-workers (background).",
-				"Hutton, Skovlander Refugees/Revolutionaries, Charhollow.",
-				"The Circle of Flame, a secret society."
-			]
+			"Sources": []
 		},
 		{
 			"Name": "Stupor",
 			"Description": "You seek oblivion in the abuse of drugs, drinking to excess, getting beaten to a pulp in the fighting pits, etc.",
-			"Sources": [
-				"Mardin Gull, the Leaky Bucket, tavern, Crow’s Foot.",
-				"Pux Bolin, the Harping Monkey, tavern, Nightmarket.",
-				"Helene, Silver Stag casino, Silkshore.",
-				"Lady Freyla, the Emperor’s Cask, bar, Whitecrown.",
-				"Avrick, powder dealer, Barrowcleft.",
-				"Rolan Volaris, the Veil, social club, Nightmarket.",
-				"Madame Tesslyn, the Red Lamp, brothel, Silkshore.",
-				"Traven’s smoke shop, Coalridge.",
-				"Eldrin Prichard, the Silver Swan pleasure barge, Brightstone canals.",
-				"Jewel, Bird, and Shine, Catcrawl Alley, the Docks."
-			]
+			"Sources": []
 		},
 		{
 			"Name": "Weird",
 			"Description": "You experiment with strange essences, consort with rogue spirits, observe bizarre rituals or taboos, etc.",
-			"Sources": [
-				"The hooded proprietor of a half-flooded grotto tavern near the docks. Strange passageways lead to stranger chambers beyond.",
-				"Father Yoren, House of the Weeping Lady, Six Towers.",
-				"“Salia,” a spirit of the Reconciled, which moves from body to body at their whim.",
-				"Sister Thorn, deathlands scavenger gang, Gaddoc Station.",
-				"Ojak, Tycherosi rooftop market vendor, Silkshore.",
-				"Aranna the Blessed, cultist of a forgotten god, barge moored in Nightmarket."
-			]
+			"Sources": []
 		}
 	],
 	"Backgrounds": [
 		{
 			"Name": "Academic",
 			"Example": "Scholar, professor, journalist, etc. You studied how the world works, before it stopped working that way.",
-			"BlurbFlavor": "an academic"
+			"BlurbFlavor": "an academic",
+ 		    "SuggestedActions": "Study or Attune"
 		},
 		{
 			"Name": "Labour",
 			"Example": "Shearer, truckie, warehouse picker, etc. You moved things and fixed things.",
-			"BlurbFlavor": "a laborer"
+			"BlurbFlavor": "a laborer",
+            "SuggestedActions": "Wreck or Tinker"
 		},
 		{
 			"Name": "Law",
 			"Example": "Barrister, policeman, detective, etc. You enforced rules, whether for the public or for whoever paid.",
-			"BlurbFlavor": "an \"incorruptible\" representative of the law"
+			"BlurbFlavor": "an \"incorruptible\" representative of the law",
+  		    "SuggestedActions": "Hunt or Command"
 		},
 		{
 			"Name": "Trade",
 			"Example": "Shopkeeper, publican, crafts-person, etc. You bought, sold or made things, and December kept you afloat.",
-			"BlurbFlavor": "a trader"
+			"BlurbFlavor": "a trader",
+ 		    "SuggestedActions": "Tinker or Consort"
 		},
 		{
 			"Name": "Military",
 			"Example": "Soldier, mercenary, elite elf operative, etc. You were trained to follow orders into bad places.",
-			"BlurbFlavor": "an enlisted"
+			"BlurbFlavor": "an enlisted",
+  		    "SuggestedActions": "Skirmish or Survey"
 		},
 		{
 			"Name": "Spotlight",
 			"Example": "Streamer, carol singer, failed actor, etc. People watched you, and you knew how to keep them watching.",
-			"BlurbFlavor": "a noble"
+			"BlurbFlavor": "a noble",
+    		"SuggestedActions": "Sway or Finesse"
 		},
 		{
 			"Name": "Underworld",
 			"Example": "Street urchin, gang member, young thug, etc. You were already on the Naughty list and earned your place there.",
-			"BlurbFlavor": "a \"law-abiding citizen\""
+			"BlurbFlavor": "a \"law-abiding citizen\"",
+    		"SuggestedActions": "Prowl or Skirmish"
 		}
 	],
 	"Attributes": [
